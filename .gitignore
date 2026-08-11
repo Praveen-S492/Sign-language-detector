@@ -1,0 +1,6 @@
+.idea/
+.venv/
+Data/
+hand_landmarker.task
+__pycache__/
+*.pyc
